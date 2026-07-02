@@ -1,0 +1,7 @@
+{
+  "cursos": [
+    { "id": 1, "nomcurso": "JavaScript Avanzado", "activo": true },
+    { "id": 2, "nomcurso": "Base de Datos", "activo": true },
+    { "id": 3, "nomcurso": "Arquitectura de Computadoras", "activo": false }
+  ]
+}
